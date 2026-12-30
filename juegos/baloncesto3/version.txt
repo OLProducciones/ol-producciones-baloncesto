@@ -1,9 +1,9 @@
-version=1.0.87
+version=1.0.88
 exe=baloncesto3.exe
-md5=1d78ead4a68bd55dbe413508ae029eb9
-tamano=717824
-paquete=baloncesto3-1.0.87.paquete
-paquete_md5=727dccb1853c5718462485286ed595fa
-apk=BaloncestoAccesible-1.0.87.apk
-apk_md5=e2513b7a0b12af52a7df195d0404fe6e
+md5=82a6bb18ec36d8c1ae25490e5617fe72
+tamano=719360
+paquete=baloncesto3-1.0.88.paquete
+paquete_md5=e00316111fdecb48bb9d44c7a4b5ca1c
+apk=BaloncestoAccesible-1.0.88.apk
+apk_md5=9b68949ca49c9008446249eb0db50903
 apk_tamano=32360866
