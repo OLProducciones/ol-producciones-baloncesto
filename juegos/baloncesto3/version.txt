@@ -1,0 +1,6 @@
+version=1.0.83
+exe=baloncesto3.exe
+md5=ddd70783aaff79d500de0c3e657dc9ce
+tamano=717824
+paquete=baloncesto3-1.0.83.paquete
+paquete_md5=dd8e526f2aa0a39277f6d9abc7ba8fa3
